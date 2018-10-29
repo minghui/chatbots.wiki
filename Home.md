@@ -16,13 +16,13 @@ Assistant bots
 [SuperAgent: A Customer Service Chatbot for E-commerce Websites](https://www.microsoft.com/en-us/research/publication/superagent-customer-service-chatbot-e-commerce-websites/)
 
 IR for chatbots:
-[Z. Ji, Z. Lu, and H. Li. 2014. An Information Retrieval Approach to Short Text Conversation. CoRR abs/1408.6988 (2014).]
-[R. Yan, Y. Song, and H. Wu. 2016. Learning to Respond with Deep Neural Networks for Retrieval-Based Human-Computer Conversation System. In SIGIR.]
-[R. Yan, D. Zhao, and W. E. 2017. Joint Learning of Response Ranking and Next
-Utterance Suggestion in Human-Computer Conversation System. In SIGIR ’17.]
-[Response Ranking with Deep Matching Networks and External Knowledge in Information-seeking Conversation Systems.](https://arxiv.org/abs/1805.00188)
-[Transfer Learning on Retrieval-based Question Answering Systems.](https://arxiv.org/abs/1806.05434)
-[Transfer Learning for Context-Aware Question Matching.](https://arxiv.org/abs/1806.05434)
+* [Z. Ji, Z. Lu, and H. Li. 2014. An Information Retrieval Approach to Short Text Conversation. CoRR abs/1408.6988 (2014).]
+* [R. Yan, Y. Song, and H. Wu. 2016. Learning to Respond with Deep Neural Networks for Retrieval-Based Human-Computer Conversation System. In SIGIR.]
+* [R. Yan, D. Zhao, and W. E. 2017. Joint Learning of Response Ranking and Next
+* Utterance Suggestion in Human-Computer Conversation System. In SIGIR ’17.]
+* [Response Ranking with Deep Matching Networks and External Knowledge in Information-seeking Conversation Systems.](https://arxiv.org/abs/1805.00188)
+* [Transfer Learning on Retrieval-based Question Answering Systems.](https://arxiv.org/abs/1806.05434)
+* [Transfer Learning for Context-Aware Question Matching.](https://arxiv.org/abs/1806.05434)
 
 Seq2Seq for chit-chat:
 [A. Ritter, C. Cherry, and W. B. Dolan. 2011. Data-Driven Response Generation in Social Media. In ACL ’11.]
